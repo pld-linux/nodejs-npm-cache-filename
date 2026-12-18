@@ -1,13 +1,13 @@
 %define		pkg	npm-cache-filename
 Summary:	Given a cache folder and url, return the appropriate cache folder
 Name:		nodejs-%{pkg}
-Version:	1.0.1
-Release:	2
+Version:	1.0.2
+Release:	1
 License:	ISC
 Group:		Development/Libraries
 #Source0:	http://registry.npmjs.org/nodejs-npm-cache-filename/-/%{pkg}-%{version}.tgz
 Source0:	https://github.com/npm/npm-cache-filename/archive/v%{version}/%{pkg}-%{version}.tar.gz
-# Source0-md5:	aad1eececeefefb5e9f444ad23d0a1ec
+# Source0-md5:	f84d0fcc5b308a79fe35d090715c5cd7
 URL:		https://github.com/npm/npm-cache-filename
 BuildRequires:	rpmbuild(macros) >= 1.634
 BuildRequires:	sed >= 4.0
